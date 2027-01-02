@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DoBear Blocker</title>
+  <link rel="stylesheet" href="theme.css">
+  <script src="options.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><img src="icon128.png" width="34" height="34" alt="">DoBear Blocker</header>
+    <h1>Browser pairing</h1>
+    <p role="status">Checking…</p>
+    <form>
+      <label for="code">Pairing code from DoBear</label>
+      <div class="actions">
+        <input id="code" required maxlength="9" pattern="[A-Za-z2-9]{4}-?[A-Za-z2-9]{4}" placeholder="XXXX-XXXX" autocomplete="off" spellcheck="false">
+        <button>Pair</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
